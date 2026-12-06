@@ -1,0 +1,8 @@
+resource_id,locale,status,translation,context
+0007,fr-FR,READY,Café,Menu label
+7,fr-CA,READY,Café,Menu label
+0102,ja-JP,READY,"保存しました, 次へ
+続行","Dialog: ""saved"""
+0103,ar,READY,تم الحفظ,RTL text
+0104,de-DE,BLOCKED,Speichern,Needs context
+0105,zh-CN,READY,已保存,Button: ✅
