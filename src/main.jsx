@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import * as XLSX from "xlsx";
+import { readWorkbook } from "./read-workbook.js";
 import {
   ArrowDown, ArrowUp, BarChart3, Check, ChevronDown, ChevronLeft, ChevronRight,
   Columns3, Copy, Download, ExternalLink, EyeOff, FileCode2, FileSpreadsheet, Filter, FilterX, FolderOpen,
@@ -314,7 +315,7 @@ async function parseFile(file) {
   }
   let workbook;
   try {
-    workbook = XLSX.read(data, { type: "array", cellDates: true });
+    workbook = readWorkbook(data, file.name);
   } catch {
     throw new Error(`${file.name} could not be read as an Excel workbook.`);
   }

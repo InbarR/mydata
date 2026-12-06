@@ -48,6 +48,17 @@ npm run build
 
 The Vite build produces a self-contained `dist/index.html`.
 
+## Import regression tests
+
+```powershell
+npm test
+```
+
+The CSV tests cover both marked and unmarked UTF-8, legacy encodings, and
+unchanged XLSX import. The synthetic multilingual
+[localization CSV fixture and reproduction](https://spreadsheettoapp.ai/tools/csv-viewer#compare-translation-csv)
+are available publicly; the test keeps a local copy so it can run offline.
+
 ## Offline artifact
 
 Download and open [`mydata.html`](./mydata.html) directly in a modern browser.
